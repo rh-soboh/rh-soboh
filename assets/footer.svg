@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="150" viewBox="0 0 1200 150" role="img" aria-labelledby="title">
+<title id="title">Thanks for stopping by. Let's build something good.</title>
+<rect width="1200" height="150" rx="20" fill="#0c1721"/><rect x="1" y="1" width="1198" height="148" rx="19" fill="none" stroke="#2b4650"/>
+<path d="M0 0H1200" stroke="#8df3c5" stroke-opacity=".7" stroke-width="3"/>
+<text x="44" y="60" fill="#f0f8f8" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="700">Thanks for stopping by.</text>
+<text x="44" y="93" fill="#9eb5be" font-family="Arial, Helvetica, sans-serif" font-size="17">Let's build something good.</text>
+<text x="1150" y="80" text-anchor="end" fill="#8df3c5" font-family="monospace" font-size="15" letter-spacing="2">&lt; / &gt;</text>
+</svg>

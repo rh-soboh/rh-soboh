@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="590" height="290" viewBox="0 0 590 290" role="img" aria-labelledby="title">
+<title id="title">Open source — contributions across the OpenShift ecosystem</title>
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#1a253b"/><stop offset="1" stop-color="#0d1522"/></linearGradient></defs>
+<rect width="590" height="290" rx="20" fill="url(#bg)"/><rect x="1" y="1" width="588" height="288" rx="19" fill="none" stroke="#354863"/>
+<text x="30" y="39" fill="#a9c8ff" font-family="monospace" font-size="12" letter-spacing="1.5">02 / COMMUNITY</text><text x="552" y="40" text-anchor="end" fill="#b9d2ff" font-family="Arial" font-size="25">↗</text>
+<text x="30" y="105" fill="#f1f6ff" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="27">Open source</text>
+<text x="30" y="138" fill="#b5c5d7" font-family="Arial, Helvetica, sans-serif" font-size="16">Contributing to projects across</text><text x="30" y="161" fill="#b5c5d7" font-family="Arial, Helvetica, sans-serif" font-size="16">the OpenShift ecosystem.</text>
+<rect x="30" y="220" width="106" height="30" rx="15" fill="#243b59"/><text x="83" y="240" text-anchor="middle" fill="#bed5ff" font-family="monospace" font-size="12">OPENSHIFT</text>
+<rect x="144" y="220" width="64" height="30" rx="15" fill="#243b59"/><text x="176" y="240" text-anchor="middle" fill="#bed5ff" font-family="monospace" font-size="12">GIT</text>
+<g transform="translate(414 95)" fill="none" stroke="#a9c8ff" stroke-width="2" opacity=".7"><circle cx="18" cy="18" r="8"/><circle cx="100" cy="18" r="8"/><circle cx="18" cy="90" r="8"/><circle cx="100" cy="90" r="8"/><circle cx="59" cy="54" r="12"/><path d="M24 23L49 47M94 23L69 47M24 85L49 61M94 85L69 61"/></g>
+</svg>
