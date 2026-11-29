@@ -4,7 +4,7 @@
 
 Software engineer based in Dublin. My work spans cloud infrastructure and applications: I've contributed to OpenShift, built a routine tracker for mobile, and made tools for the terminal.
 
-[Selected work](#selected-work) · [On the bench](#on-the-bench) · [Toolkit](#toolkit) · [Activity](#activity)
+[Selected work](#selected-work) · [Toolkit](#toolkit) · [Activity](#activity)
 
 ## Selected work
 
@@ -24,10 +24,6 @@ Pull requests across the OpenShift ecosystem, including dependency security upda
 - **[AI Humanizer Tool](https://github.com/rh-soboh/ai-humanzer-tool)** is a Python text toolkit with a CLI, web interface, and local model support.
 
 </details>
-
-## On the bench
-
-As of 29 November 2026, Bloom was the most recently updated of my public project repositories. It’s a final-year project built in iterations around routines, habits, and progress tracking. This note is maintained manually.
 
 ## Toolkit
 
