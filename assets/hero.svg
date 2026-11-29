@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1100" height="300" viewBox="0 0 1100 300" role="img" aria-labelledby="title description">
-<title id="title">Shadrach Oboh — software engineer</title>
+<title id="title">rh-soboh — software engineer</title>
 <desc id="description">A dark editorial banner with an abstract network of connected nodes.</desc>
 <defs>
   <pattern id="dots" width="25" height="25" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#a3a7c8" fill-opacity=".13"/></pattern>
@@ -8,7 +8,7 @@
 <rect width="1100" height="300" rx="8" fill="url(#shade)"/>
 <rect width="1100" height="300" rx="8" fill="url(#dots)"/>
 <rect x=".5" y=".5" width="1099" height="299" rx="7.5" fill="none" stroke="#343440"/>
-<text x="47" y="53" fill="#b6aadf" font-family="monospace" font-size="12" letter-spacing="2">SHADRACH OBOH / SOFTWARE ENGINEER</text>
+<text x="47" y="53" fill="#b6aadf" font-family="monospace" font-size="12" letter-spacing="2">RH-SOBOH / SOFTWARE ENGINEER</text>
 <text x="43" y="142" fill="#f1f0f4" font-family="Arial,Helvetica,sans-serif" font-size="65" font-weight="700" letter-spacing="-2.5">Making things</text>
 <text x="43" y="214" fill="#f1f0f4" font-family="Arial,Helvetica,sans-serif" font-size="65" font-weight="700" letter-spacing="-2.5">work<tspan fill="#ac9be8">.</tspan></text>
 <text x="47" y="260" fill="#a7a6b5" font-family="Arial,Helvetica,sans-serif" font-size="16">Software, systems, and the details in between.</text>

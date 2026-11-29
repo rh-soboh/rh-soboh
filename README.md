@@ -1,6 +1,6 @@
-<img src="assets/hero.svg" width="100%" alt="Shadrach Oboh, software engineer. Software, systems, and the details in between." />
+<img src="assets/hero.svg" width="100%" alt="rh-soboh, software engineer. Software, systems, and the details in between." />
 
-# Shadrach Oboh
+# rh-soboh
 
 Software engineer based in Dublin. My work spans cloud infrastructure and applications: I've contributed to OpenShift, built a routine tracker for mobile, and made tools for the terminal.
 
